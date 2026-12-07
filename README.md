@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,60:062b1f,100:0b3d2c&height=190&section=header&text=Karim%20Wafa&fontSize=50&fontColor=00ff9c&fontAlignY=40&desc=Cybersecurity%20%C2%B7%20Cloud%20%C2%B7%20Software%20%C2%B7%20Data&descSize=17&descAlignY=62&descColor=a7f3d0" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,60:062b1f,100:0b3d2c&height=190&section=header&text=Karim%20Wafa&fontSize=50&fontColor=00ff9c&fontAlignY=40&desc=Cybersecurity%20%C2%B7%20Cloud%20%C2%B7%20Software&descSize=17&descAlignY=62&descColor=a7f3d0" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1100&color=00FF9C&center=true&vCenter=true&width=620&lines=%24+whoami+%E2%86%92+cybersecurity+student+%40+GIU;Blue+team%3A+SOC+detections+%2B+MITRE+ATT%26CK;Red+team%3A+recon%2C+exploitation%2C+privesc;Cloud+security+on+AWS+%E2%98%81%EF%B8%8F;Applied+crypto%3A+commitments%2C+ZK%2C+MPC+%F0%9F%94%90;Minors%3A+software+engineering+%2B+data+science" alt="Typing intro" />
 
