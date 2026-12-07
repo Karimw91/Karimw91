@@ -97,7 +97,7 @@
 
 <img src="https://streak-stats.demolab.com/?user=Karimw91&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub streak" />
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Karimw91&bg_color=1a1b27&color=38bdf8&line=70a5fd&point=ffffff&area=true&hide_border=true" alt="Contribution graph" />
+<img width="90%" src="https://ghchart.rshah.org/38bdf8/Karimw91" alt="Contribution chart" />
 
 </div>
 
