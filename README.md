@@ -156,7 +156,7 @@ speaks:    Arabic (native), English (C2), German (A2)
 
 ### 🏅 Training & achievements
 
-- 🏆 **ICPC Qualifier (2024)**: selected to train and compete in the International Collegiate Programming Contest
+- 🏆 **ICPC Qualifier (2025)**: selected to train and compete in the International Collegiate Programming Contest
 - 🌐 **Cisco CCNA Training Program**: 100 hours, WE (Telecom Egypt), Aug–Sep 2025
 - 🛡️ **Intro to Cybersecurity**: Cisco Networking Academy, Dec 2024
 - 💻 **Full Stack Web Development**: Udemy, Sep 2024
